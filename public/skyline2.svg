@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+  <g fill="#e8bf5f">
+    <!-- left towers -->
+    <rect x="0" y="212" width="72" height="108"/>
+    <rect x="80" y="166" width="52" height="154"/>
+    <rect x="140" y="226" width="84" height="94"/>
+    <rect x="232" y="150" width="46" height="170"/>
+    <rect x="286" y="196" width="66" height="124"/>
+    <rect x="360" y="130" width="54" height="190"/>
+    <rect x="422" y="200" width="44" height="120"/>
+
+    <!-- rogers centre dome -->
+    <rect x="482" y="294" width="136" height="26"/>
+    <path d="M482,296 Q550,196 618,296 Z"/>
+
+    <!-- cn tower -->
+    <rect x="678" y="6" width="4" height="98"/>
+    <polygon points="667,320 676,128 684,128 693,320"/>
+
+    <!-- right towers -->
+    <rect x="720" y="186" width="60" height="134"/>
+    <rect x="790" y="140" width="52" height="180"/>
+    <rect x="852" y="206" width="76" height="114"/>
+    <rect x="938" y="110" width="56" height="210"/>
+    <rect x="1004" y="176" width="68" height="144"/>
+    <rect x="1080" y="156" width="46" height="164"/>
+    <rect x="1134" y="200" width="82" height="120"/>
+    <rect x="1226" y="166" width="52" height="154"/>
+    <rect x="1288" y="186" width="72" height="134"/>
+    <rect x="1370" y="212" width="70" height="108"/>
+  </g>
+
+  <!-- cn tower pods -->
+  <g fill="#c99a34">
+    <ellipse cx="680" cy="98" rx="12" ry="8"/>
+    <ellipse cx="680" cy="120" rx="31" ry="15"/>
+    <ellipse cx="680" cy="140" rx="18" ry="8"/>
+  </g>
+</svg>

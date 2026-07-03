@@ -1,0 +1,54 @@
+/* scarlet witch theme. dark cherry red bg, gold accents. always dark. */
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&display=swap");
+
+:root {
+  --text: #f0c3bd;          /* warm light red-rose, readable */
+  --text-h: #fdeeec;        /* near-white, warm */
+  --bg: #520b10;            /* dark rich RED (not pink) */
+  --bg-2: #6a1216;          /* lifted surface (notice bar, alert cards) */
+  --card-bg: #6e1418;       /* card surface: redder berry that lifts off the bg */
+  --border: #97352c;        /* warm red border */
+  --code-bg: #400a0c;
+  --accent: #f6323a;        /* bright red (less pink) */
+  --accent-2: #a0141a;      /* deep red */
+  --accent-hi: #ff5a48;     /* warm bright-red highlight */
+  --gold: #e8bf5f;          /* warm gold, pops on dark */
+  --accent-bg: rgba(246, 50, 58, 0.16);
+  --accent-glow: rgba(246, 50, 58, 0.50);
+  --error: #ffbf4a;         /* amber, distinct from the reds */
+  --error-bg: rgba(255, 191, 74, 0.14);
+  --shadow: rgba(0, 0, 0, 0.5) 0 14px 34px -12px;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --display: "Oswald", "Arial Narrow", system-ui, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  /* bg colour on :root so things behind content still show */
+  overflow-x: hidden;
+}
+
+
+code {
+  font-family: var(--mono);
+  font-size: 0.85em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--code-bg);
+  color: var(--text-h);
+}
+
